@@ -3,3 +3,79 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body{
+    background-image: url("./assets/background3.jpg");
+    
+    display: flex;
+    flex-direction: column;
+     min-height: 100vh;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.keys{
+    
+   
+   
+}
+.w{
+background-image:url("./assets/crash.png") ;
+}
+.a{
+background-image:url("./assets/kick.png") ;
+}
+.s{
+background-image:url("./assets/snare.png") ;
+}
+.d{
+background-image:url("./assets/tom1.png") ;
+}
+.f{
+background-image:url("./assets/tom2.png") ;
+}
+.j{
+background-image:url("./assets/tom3.png") ;
+}
+.k{
+background-image:url("./assets/tom4.png") ;
+}
+.key{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    border-radius: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    color: orangered;
+    opacity: 0.8;
+    text-shadow: 4px 4px 6px  black;
+    box-shadow: 4px 4px 7px rgba(0, 0, 0, 0.8);
+    transition: transform  0.1s ease;
+}
+.key:active{
+    transform: translateY(5px);
+    transform: translateX(5px);
+    height: 105px;
+    width: 105px;
+    
+    outline-offset: 2px;
+    outline-width: 2px;
+    outline-color: orangered;
+    outline-style: solid;
+}
+header{
+    display: block;
+    margin: 30px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    text-shadow: 6px 8px 10px rgba(0,0,0,0.8);
+}
+footer{
+    color: white;
+    font-family:Arial ;
+    margin: 40px;
+    text-shadow: 6px 8px 10px rgba(0,0,0,0.8);
+
+}
