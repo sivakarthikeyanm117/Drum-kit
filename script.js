@@ -1,15 +1,26 @@
 document.querySelector('.keys').addEventListener("click", (e)=>{
     playSound(e.target.innerHTML);
-    console.log(e.target.innerHTML)
+    makeAnimation(e.target.innerHTML)
+    
+    
     
 });
 document.addEventListener("keypress",(e)=>{
     playSound(e.key);
-    console.log(e.key)
+    makeAnimation(e.key);
+    
     
 });
 
+function makeAnimation(key){
+    var Btn = document.querySelector("."+key.toLowerCase()) 
+    Btn.classList.toggle("keyAnimate");
+    console.log(key)
+    console.log(key)
+    setTimeout(()=>{Btn.classList.toggle("keyAnimate")
 
+    },90)
+}
 
 function playSound(key){
      key = key.toLowerCase()

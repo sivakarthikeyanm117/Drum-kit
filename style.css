@@ -49,9 +49,20 @@ background-image:url("./assets/tom4.png") ;
     box-shadow: 4px 4px 7px rgba(0, 0, 0, 0.8);
     transition: transform  0.1s ease;
 }
-.key:active{
+/* .key:active{
     transform: translateY(5px);
     transform: translateX(5px);
+    height: 105px;
+    width: 105px;
+    
+    outline-offset: 2px;
+    outline-width: 2px;
+    outline-color: orangered;
+    outline-style: solid;
+} */
+.keyAnimate{
+    transform: translate(5px,5px);
+    
     height: 105px;
     width: 105px;
     
